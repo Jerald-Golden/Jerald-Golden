@@ -1,6 +1,12 @@
 ### Hi there, I'm Jerald Golden B! 👋
 
-I am a passionate FullStack and ThreeJs Developer seeking to leverage the current technology to create innovative solutions. Experienced in coding, problem-solving, and project management. Lifelong learner and enthusiastic team player. Ready to contribute to the ever-evolving tech landscape.😃
+I'm a software developer with experience in building web applications, developing software solutions, and working across frontend and backend technologies. I enjoy solving complex problems, exploring new technologies, and turning ideas into practical, scalable applications.
+
+Throughout my experience at HEXR Factory and AALAI, I've worked on diverse software development challenges, ranging from full-stack application development to interactive 3D systems, procedural asset generation, and real-time factory simulations.
+
+I enjoy working with modern technologies, understanding systems at a deeper level, optimizing performance, and developing solutions that are both technically sound and practical.
+
+I'm always interested in learning, experimenting, and taking on challenging projects across different areas of software development.
 
 ### Languages and Tools:
 
