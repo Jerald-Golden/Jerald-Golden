@@ -69,4 +69,4 @@ I am a passionate FullStack and ThreeJs Developer seeking to leverage the curren
 
 ### How to Reach Me
 
-Email: [jeraldgolden00@gmail.com] || LinkedIn: [https://www.linkedin.com/in/jerald-golden-b-04761924a/]
+Email: [jeraldgolden00@gmail.com] || LinkedIn: [https://www.linkedin.com/in/jeraldgolden/]
