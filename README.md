@@ -69,8 +69,8 @@ I enjoy understanding how things work under the hood, solving complex engineerin
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jerald-golden&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=jerald-golden&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+  <img height="190" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jerald-golden&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+  <img height="190" width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=jerald-golden&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 ---
